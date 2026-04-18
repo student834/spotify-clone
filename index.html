@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/spotifyimg.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="nav-left">
+            <div class="spot-image">
+                <img src="assets/spotifyimg.webp" style="height: 35px; width: 35px;">
+            </div>
+            <div class="circle-icon">
+                <i class="fa-solid fa-house"></i>
+            </div>
+        </div>
+        <div class="nav-center">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="What do you want to play?">
+            <i class="fa-regular fa-folder"></i>
+        </div>
+        <div class="nav-right">
+            <a href="#" class="hide">Premium</a>
+            <a href="#" class="hide">Support</a>
+            <a href="#" class="hide">Download</a>
+            <span class="divider"></span>
+            <a href="#"><i class="fa-regular fa-circle-down"></i>Install</a>
+            <a href="#">Sign up</a>
+            <button class="login-btn">Log in</button>
+        </div>
+    </div>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+                <h4>Your Library</h4>
+                <button class="badge">
+                    <i class="fa-solid fa-plus"></i>
+                    Create
+                </button>
+            </div>
+            <div class="liv-box">
+                <div class="box">
+                    <p class="box-p1">Create your first playlist</p>
+                    <p class="box-p2">It's easy, we'll help you</p>
+                    <button class="badge-b">Create playlist</button>
+                </div>
+                <div class="box">
+                    <p class="box-p1">Let's find some podcasts to follow</p>
+                    <p class="box-p2">We'll keep you updated on new episodes</p>
+                    <button class="badge-b">Browse podcasts</button>
+
+                    <div class="sidebar-footer">
+                        <div class="footer-links">
+                            <a href="#">Legal</a>
+                            <a href="#">Safety & Privacy Center</a>
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Cookies</a>
+                            <a href="#">About Ads</a>
+                            <a href="#">Accessiblity</a>
+                            <a href="#" class="cookies-white">Cookies</a>
+                        </div>
+                        <div class="language-button">
+                            <button class="btn-lang">
+                                <i class="fa-solid fa-globe"></i> English
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <h1 class="h2">Trending songs</h1>
+            <div class="card-container">
+                <div class="card" data-song="1.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.1.jpg" class="img">
+                        <div class="play-btn-green">
+                            <i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Bairan</p>
+                    <p class="card-info">Bangaree</p>
+                </div>
+
+                <div class="card" data-song="2.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.2.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Sheesha-Aakhya Mai Aakh Gali JO Bairan</p>
+                    <p class="card-info">Mitta Ror, Swara Verma</p>
+                </div>
+                <div class="card" data-song="3.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.3.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Ek DIN Title Tack</p>
+                    <p class="card-info">Arjit Singh, Aamir Khan</p>
+                </div>
+                <div class="card" data-song="4.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.4.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Pavazha Malli-From "Think India"</p>
+                    <p class="card-info">Sai Abhyankkar,Shruti Hassan,Vivek</p>
+                </div>
+
+                <div class="card" data-song="5.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.5.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Tabaahi - From"Toxixc"</p>
+                    <p class="card-info">Vishal Mishra , Raj Shekhar</p>
+                </div>
+                <div class="card" data-song="6.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.6.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Bairi</p>
+                    <p class="card-info">Virat, Pradeep Solanki, Heena</p>
+                </div>
+
+                <div class="card" data-song="7.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.7.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Aaya Sher (From "The Paradise")</p>
+                    <p class="card-info">Sai Abhyankkar, Shruti Hassan</p>
+                </div>
+                <div class="card" data-song="8.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.8.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Rai Rai Raa Raa</p>
+                    <p class="card-info">Hema Chandra, Shravana</p>
+                </div>
+                <div class="card" data-song="9.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.9.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Tateeree</p>
+                    <p class="card-info">Badshah(Aditya Pratik Singh Sisodia)</p>
+                </div>
+
+                <div class="card" data-song="10.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.10.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Tu Na Samjhe</p>
+                    <p class="card-info">Hello Raja , Maxx Turnner</p>
+                </div>
+                <div class="card" data-song="11.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.11.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Endhayya Sammi</p>
+                    <p class="card-info">Shweta Mohan , Ajay Gogavale</p>
+                </div>
+
+                <div class="card" data-song="12.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.12.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Kaattuchembakam</p>
+                    <p class="card-info">Jakes Bejoy, Vishal Mishra, and Aavani Malhar</p>
+                </div>
+                <div class="card" data-song="13.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.13.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Aurra 10/10</p>
+                    <p class="card-info">Hiphop Tamizha</p>
+                </div>
+                <div class="card" data-song="14.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.14.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Ram Ji Aake Bhala Karenge</p>
+                    <p class="card-info">Armaan Malik, Dev Arijit, and Kumaar</p>
+                </div>
+                <div class="card" data-song="15.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.15.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Rubaroo</p>
+                    <p class="card-info">Faheem Abdullah, Chinmayi Sripada, Bheems Ceciroleo, and Ritesh Rajwada</p>
+                </div>
+                <div class="card" data-song="16.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.16.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Ganga Ke Kinare</p>
+                    <p class="card-info">Bunny, Sagar</p>
+                </div>
+                <div class="card" data-song="17.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.17.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Iss Tarah</p>
+                    <p class="card-info">Sonu Nigam</p>
+                </div>
+                <div class="card" data-song="Mexico.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.18.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Mexico</p>
+                    <p class="card-info">Karan Aujla</p>
+                </div>
+                <div class="card" data-song="Govindudu Andarivaadele.mp3">
+                    <div class="img-container">
+                        <img src="assets/img.19.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Govindudu Andarivaadele</p>
+                    <p class="card-info">Yuvan Shankar Raja</p>
+                </div>
+                <div class="card" data-song="Don't Forget About Me, Demos,mp3">
+                    <div class="img-container">
+                        <img src="assets/img.20.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Don't Forget About Me, Demos</p>
+                    <p class="card-info">Dominic Fike</p>
+                </div>
+            </div>
+            <h1 class="ar">Popular artists</h1>
+
+            <div class="card-container">
+                <div class="card" data-song="Pritum.mp3">
+                    <div class="img-container">
+                        <img src="assets/ar.img.1.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Pritum</p>
+                    <p class="card-info">Artist</p>
+                </div>
+                <div class="card" data-song="A.R. Rahman.mp3">
+                    <div class="img-container">
+                        <img src="assets/ar.img.2.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">A.R. Rahman</p>
+                    <p class="card-info">Artist</p>
+                </div>
+
+                <div class="card" data-song="Arijit Singh.mp3">
+                    <div class="img-container">
+                        <img src="assets/ar.img.3.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Arijit Singh</p>
+                    <p class="card-info">Artist</p>
+                </div>
+                <div class="card" data-song="Sachin-Jigar.mp3">
+                    <div class="img-container">
+                        <img src="assets/ar.img.4.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Sachin-Jigar</p>
+                    <p class="card-info">Artist</p>
+                </div>
+                <div class="card" data-song="Vishal-Shekhar.mp3">
+                    <div class="img-container">
+                        <img src="assets/ar.img.5.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Vishal-Shekhar</p>
+                    <p class="card-info">Artist</p>
+                </div>
+                <div class="card" data-song="Atif Aslam.mp3">
+                    <div class="img-container">
+                        <img src="assets/ar.img.6.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Atif Aslam</p>
+                    <p class="card-info">Artist</p>
+                </div>
+                <div class="card" data-song="Anirudh Ravichander.mp3">
+                    <div class="img-container">
+                        <img src="assets/ar.img.7.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Anirudh Ravichander</p>
+                    <p class="card-info">Artist</p>
+                </div>
+                <div class="card" data-song="Udit Narayan.mp3">
+                    <div class="img-container">
+                        <img src="assets/ar.img.8.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Udit Narayan</p>
+                    <p class="card-info">Artist</p>
+                </div>
+                <div class="card" data-song="Yo Yo Honey Singh.mp3">
+                    <div class="img-container">
+                        <img src="assets/ar.img.9.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Yo Yo Honey Singh</p>
+                    <p class="card-info">Artist</p>
+                </div>
+                <div class="card" data-song="Shankar-Ehsaan-Loy.mp3">
+                    <div class="img-container">
+                        <img src="assets/ar.img.10.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Shankar-Ehsaan-Loy</p>
+                    <p class="card-info">Artist</p>
+                </div>
+            </div>
+
+            <h1 class="song">Popular albums and singles</h1>
+            <div class="card-container">
+                <div class="card" data-song="Aashiqui 2.mp3">
+                    <div class="img-container">
+                        <img src="assets/al.img.1.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Aashiqui 2</p>
+                    <p class="card-info">Mithoon, Ankit Tiwari, Jeet Gannguli</p>
+                </div>
+                <div class="card" data-song="Ye Jawaani Hai Dewaani.mp3">
+                    <div class="img-container">
+                        <img src="assets/al.img.2.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Ye Jawaani Hai Dewaani</p>
+                    <p class="card-info">Pritum</p>
+                </div>
+                <div class="card" data-song="Sanam Teri Kasam (Original Motion Picture Soundtrack).mp3">
+                    <div class="img-container">
+                        <img src="assets/al.img.3.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Sanam Teri Kasam (Original Motion Picture Soundtrack)</p>
+                    <p class="card-info">Himesh Reshammiya, Sammer Anjaan, Subrat...</p>
+                </div>
+                <div class="card" data-song="Finding Her.mp3">
+                    <div class="img-container">
+                        <img src="assets/al.img.4.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Finding Her</p>
+                    <p class="card-info">Kushagra, Bharath, Saaheal</p>
+                </div>
+                <div class="card" data-song="Young G.O.A.T.mp3">
+                    <div class="img-container">
+                        <img src="assets/al.img.5.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Young G.O.A.T</p>
+                    <p class="card-info">Chemma Y, Gur Sidhu</p>
+                </div>
+                <div class="card" data-song="Raanjhan.mp3">
+                    <div class="img-container">
+                        <img src="assets/al.img.6.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Raanjhan("From Do Patti")</p>
+                    <p class="card-info">Sachet-Parampara,Parampara Tandon,...</p>
+                </div>
+                <div class="card" data-song="Ultimate Love Songs-Arijit Sign.mp3">
+                    <div class="img-container">
+                        <img src="assets/al.img.7.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Ultimate Love Songs-Arijit Singh</p>
+                    <p class="card-info">Arijit Singh</p>
+                </div>
+                <div class="card" data-song="Making Memories.mp3">
+                    <div class="img-container">
+                        <img src="assets/al.img.8.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Making Memories</p>
+                    <p class="card-info">Karan Aujla, Ikky</p>
+                </div>
+                <div class="card" data-song="Sicario.mp3">
+                    <div class="img-container">
+                        <img src="assets/al.img.9.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-title">Sicario</p>
+                    <p class="card-info">Shubh</p>
+                </div>
+            </div>
+
+            <h1 class="ra">Popular radio</h1>
+            <div class="card-container">
+                <div class="card" data-song="With Sachin-Jigar, Jeet Gannguli, prita... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ra.img.1.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <p class="card-info">With Sachin-Jigar , Jeet Gannguli , prita...</p>
+                </div>
+                <div class="card" data-song="With Pritum, Ankit Tiwari, Shaarib Toshi... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ra.img.2.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">With Pritum , Ankit Tiwari , Shaarib Toshi...</p>
+                </div>
+                <div class="card" data-song="With A.R.Rahman, Atif Aslam, Arijit Singh a... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ra.img.3.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">With A.R. Rahman , Atif Aslam , Arijit Singh a...</p>
+                </div>
+                <div class="card" data-song="With Vinode Rathod , Kumaar Sanu, Udit... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ra.img.4.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">With Vinode Rathod , Kumaar Sanu , Udit...</p>
+                </div>
+                <div class="card" data-song="With Karan Aujla, A.P. Dhillon, Intense and... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ra.img.5.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">With Karan Aujla , A.P. Dhillon , Intense and...</p>
+                </div>
+                <div class="card" data-song="With Hariharan, Yuvan Shankar Raja,... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ra.img.6.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">With Hariharan , Yuvan Shankar Raja,...</p>
+                </div>
+                <div class="card" data-song="With Guru Randhawa, Diljit Dosanjh, Harrd... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ra.img.7.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">With Guru Randhawa , Diljit Dosanjh , Harrd...</p>
+                </div>
+                <div class="card" data-song="With Subh, A.P. Dhillon, Perm Dhillon... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ra.img.8.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">With Subh , A.P. Dhillon , Perm Dhillon...</p>
+                </div>
+                <div class="card" data-song="With Mukesh Tabassum, Hemant... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ra.img.9.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">With Mukesh Tabassum , Hemant...</p>
+                </div>
+                <div class="card" data-song="With Anuradha Paudwal, Jatin-Lalit,... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ra.img.10.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">With Anuradha Paudwal , Jatin-Lalit , ... </p>
+                </div>
+
+            </div>
+            <h1 class="ch">Featured Charts</h1>
+            <div class="card-container">
+                <div class="card" data-song="Your weekly update of the most played... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ch.img.1.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">Your weekly update of the most played...</p>
+                </div>
+                <div class="card" data-song="Your weekly update of the most played... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ch.img.2.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">Your weekly update of the most played...</p>
+                </div>
+                <div class="card" data-song="Your daily update of the most played... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ch.img.3.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">Your daily update of the most played...</p>
+                </div>
+                <div class="card" data-song="Your daily update of the most played... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ch.img.4.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">Your daily update of the most played...</p>
+                </div>
+                <div class="card" data-song="Your daily update of the most viral tracks... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ch.img.5.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">Your daily update of the most viral tracks...</p>
+                </div>
+                <div class="card" data-song="Your daily update of the most viral tracks... .mp3">
+                    <div class="img-container">
+                        <img src="assets/ch.img.6.jpg" class="img">
+                        <div class="play-btn-green"><i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+
+                    <p class="card-info">Your daily update of the most viral tracks...</p>
+                </div>
+
+            </div>
+
+            <hr class="footer-line">
+            <div class="footer">
+
+                <div class="column">
+                    <h3>Company</h3>
+                    <a href="#">About</a>
+                    <a href="#">Jobs</a>
+                    <a href="#">For the Record</a>
+                </div>
+                <div class="column">
+                    <h3>Communities</h3>
+                    <a href="#">For Artists</a>
+                    <a href="#">Developers</a>
+                    <a href="#">Advertisisng</a>
+                    <a href="#">Investors</a>
+                    <a href="#">Vendors</a>
+                </div>
+                <div class="column">
+                    <h3>Useful links</h3>
+                    <a href="#">Support</a>
+                    <a href="#">Free Mobile App</a>
+                    <a href="#">Popular by Country</a>
+                    <a href="#">Import your music</a>
+                </div>
+                <div class="column">
+                    <h3>Spotify Plans</h3>
+                    <a href="#">Premium Lite</a>
+                    <a href="#">Premium Standard</a>
+                    <a href="#">Premium Platinum</a>
+                    <a href="#">Premium Student</a>
+                    <a href="#">Spotify Free</a>
+                </div>
+                <div class="social-icons">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+            </div>
+            <hr class="footer-line">
+            <p class="copyright">&copy 2026 Spotify AB</p>
+
+        </div>
+        <div class="music-player">
+            <div class="album">
+                <img src="assets/img.1.jpg" class="album-img" id="player-img">
+                <div class="album-body">
+                    <p class="title" id="player-title">Bairan</p>
+                    <p class="para" id="player-artist">Banjaare</p>
+                </div>
+            </div>
+            <div class="player">
+                <div class="player-controls">
+                    <i class="fa-solid fa-shuffle player-control-icon"></i>
+                    <i class="fa-solid fa-backward-step player-control-icon"></i>
+                    <i class="fa-solid fa-circle-play player-control-icon" id="masterPlay"
+                        style="opacity: 1; font-size: 2rem;"></i>
+                    <i class="fa-solid fa-forward-step player-control-icon"></i>
+                    <i class="fa-solid fa-repeat player-control-icon"></i>
+                </div>
+                <div class="playback-bar">
+                    <span class="curr_time">00.00</span>
+                    <input type="range" min="0" max="100" value="0" class="progress-bar">
+                    <span class="tot_time">00.00</span>
+                </div>
+            </div>
+            <div class="controls">
+                <i class="fa-solid fa-music"></i>
+                <i class="fa-solid fa-grip-lines"></i>
+                <i class="fa-solid fa-computer"></i>
+                <div class="music-bar">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <input type="range" min="0" max="100" class="volume-bar">
+                </div>
+                <i class="fa-solid fa-expand"></i>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
